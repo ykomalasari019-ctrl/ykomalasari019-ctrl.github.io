@@ -1,0 +1,88 @@
+body {
+    background-image: 
+        linear-gradient(
+            rgba(0,0,0,0.65),
+            rgba(0,0,0,0.75)),
+            url("images/Layla1.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #594047;
+}
+
+h2 {
+    color: #D6D6D6;
+    
+}
+
+P {
+    font-size: 18px;
+    color: #CCCCCC;
+}
+
+highlight {
+    background-color: #333333;
+    padding: 10px;
+    color: #FFD700;
+}
+
+img {
+    border-radius: 100%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+body {
+    color: #E8F0D5;
+}
+
+h1 {
+    color: #D4AF37;
+}
+
+h2 {
+    color: #A8C66C;
+}
+
+p {
+    color: #F0E8C8;
+}
+
+.highlight {
+    color: #D4AF37;
+}
+
+.container {
+    background-color: rgba(45, 35, 15, 0.88);
+    border: 2px solid #D4AF37;
+    border-radius: 15px;
+    padding: 30px;
+    margin: 40px auto;
+    width: 80%;
+    max-width: 900px;
+}
+
+img {
+    width: 300px;
+    height: auto;
+    display: block;
+    margin: 20px 0;
+    border: 3px solid #D4AF37;
+    border-radius: 12px;
+}
